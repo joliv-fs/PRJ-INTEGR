@@ -1,0 +1,15 @@
+# API
+api/target/
+*.mv.db
+*.trace.db
+
+# App
+app/node_modules/
+app/.expo/
+app/dist/
+
+# Geral
+.env
+.DS_Store
+.idea/
+.vscode/
