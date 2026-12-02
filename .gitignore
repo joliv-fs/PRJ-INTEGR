@@ -1,5 +1,6 @@
 # API
 api/target/
+api/node_modules/
 *.mv.db
 *.trace.db
 
